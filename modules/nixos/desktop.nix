@@ -11,7 +11,6 @@ _: {
           enable = true;
           enableSSHSupport = true;
         };
-        sway.enable = true;
       };
 
       environment.systemPackages = with pkgs; [

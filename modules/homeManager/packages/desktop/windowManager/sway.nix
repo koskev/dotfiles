@@ -7,7 +7,7 @@ _: {
     }:
     {
       wayland.windowManager.sway = {
-        enable = true;
+        enable = config.userSettings.defaultDesktop == "sway";
         extraConfig = builtins.readFile ./sway.conf;
         config = null;
       }
