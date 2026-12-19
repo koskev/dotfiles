@@ -129,6 +129,7 @@ _: {
           "render"
           "i2c"
           "gamemode"
+          "dialout"
         ]; # Enable ‘sudo’ for the user.
         shell = pkgs.zsh;
       };
