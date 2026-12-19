@@ -14,7 +14,6 @@ _: {
       };
 
       environment.systemPackages = with pkgs; [
-        sway
         caja
         engrampa
         unrar-free
