@@ -4,7 +4,7 @@ _: {
       u2f = {
         # pamu2fcfg > ~/.config/Yubico/u2f_keys
         # TODO: define in nix
-        cue = true;
+        settings.cue = true;
         enable = true;
       };
       services = {
