@@ -32,6 +32,8 @@ _: {
           yaml-language-server
           pyright
           nodejs
+          # Nickel
+          nls
 
           # nix
           nil
