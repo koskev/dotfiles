@@ -78,6 +78,8 @@ _: {
         font = "Lat2-Terminus16";
         keyMap = "de";
       };
+      # Enables some fonts like "noto-fonts-color-emoji"
+      fonts.enableDefaultPackages = true;
       users.users.root = {
         shell = config.hostSettings.root.shell;
         openssh.authorizedKeys.keys = config.hostSettings.root.keys;
