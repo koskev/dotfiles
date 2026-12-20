@@ -10,6 +10,7 @@ _: {
         gnupg.agent = {
           enable = true;
           enableSSHSupport = true;
+          pinentryPackage = pkgs.pinentry-gnome3;
         };
       };
 
@@ -50,6 +51,10 @@ _: {
 
         nitrokey-app2
         networkmanagerapplet
+
+        # For ssh password asking
+        gcr_4
+        pinentry-gnome3
       ];
 
       xdg.portal.wlr.enable = true;
