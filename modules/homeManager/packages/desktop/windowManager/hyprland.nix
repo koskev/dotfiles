@@ -8,6 +8,8 @@ _: {
 
     }:
     {
+      # Required for at least steam frame streaming
+      services.hyprpolkitagent.enable = true;
       home.packages = with pkgs; [
         hypridle
       ];

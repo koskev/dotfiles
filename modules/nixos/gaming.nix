@@ -45,6 +45,7 @@ _: {
           # For the steam controller cursor
           # 32 Bit
           extest.enable = true;
+          remotePlay.openFirewall = true;
         };
         firejail = {
           enable = true;
