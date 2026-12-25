@@ -96,7 +96,7 @@ _: {
         };
         "mailserver" = {
           # renovate: datasource=docker
-          image = "docker.io/mailserver/docker-mailserver:17.0.0@sha256:ba792084209b4b88340583553f2a8dba051dbc56ce84389fd267e0606d72efd5";
+          image = "docker.io/mailserver/docker-mailserver:18.1.0@sha256:7de73eb60ef8a13cd84fa7f2bdfc3615ed4c51672fdb2da43204eb53ff31acd3";
           environment = {
             "ACCOUNT_PROVISIONER" = "";
             "AMAVIS_LOGLEVEL" = "0";
