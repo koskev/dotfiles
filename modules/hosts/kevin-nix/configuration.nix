@@ -11,7 +11,6 @@ _: {
     }:
 
     {
-
       programs.gamemode = {
         enable = true;
         settings = {
@@ -130,9 +129,22 @@ _: {
           "i2c"
           "gamemode"
           "dialout"
+          "networkmanager" # For steam dongle
         ]; # Enable ‘sudo’ for the user.
         shell = pkgs.zsh;
       };
+      security.polkit.enable = true;
+      # For firejail steam
+      security.polkit.extraConfig = ''
+        polkit.addRule(function(action, subject) {
+          if (
+            action.id.indexOf("org.freedesktop.NetworkManager.") == 0 &&
+            subject.user == "kevin"
+          ) {
+            return polkit.Result.YES;
+          }
+        });
+      '';
 
       services.udev = {
         extraRules = ''
