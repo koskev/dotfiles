@@ -79,7 +79,7 @@ _: {
       virtualisation.oci-containers.containers = {
         "joplin" = {
           # renovate: datasource=docker
-          image = "docker.io/joplin/server:3.8.1@sha256:389203934a6cd710742db0d760be0a71e0fe18777a7f6851dd6bfca6372fb232";
+          image = "docker.io/joplin/server:3.8.2@sha256:a21329a92a88818c7e0d8c73da205c800690ce991164c3d2fdc0284be770b5d2";
           environment = {
             APP_BASE_URL = "https://joplin.kokev.de";
             APP_PORT = "22300";
