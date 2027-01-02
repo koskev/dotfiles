@@ -49,7 +49,8 @@ _: {
         clippy
         python3
 
-        nitrokey-app2
+        # Currently broken
+        #nitrokey-app2
         networkmanagerapplet
 
         # For ssh password asking
