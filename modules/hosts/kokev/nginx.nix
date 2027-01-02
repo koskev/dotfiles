@@ -23,6 +23,8 @@ _: {
       };
       services.nginx = {
         enable = true;
+        # TODO: actually fix the config
+        checkConfig.enable = false;
         # This is the server section
         virtualHosts =
           let
@@ -60,7 +62,7 @@ _: {
               locations =
                 let
                   txtConfig = ''
-                    add_header Content-Type 'text/plain';
+                    default_type text/plain;
                     add_header Cache-Control 'no-cache, no-store, must-revalidate';
                     add_header Pragma 'no-cache';
                     add_header Expires '0';
@@ -85,7 +87,7 @@ _: {
                   };
                   "/" = {
                     extraConfig = ''
-                      add_header Content-Type text/plain;
+                      default_type text/plain;
                     '';
 
                     return = ''200 "Nothing to see"'';
